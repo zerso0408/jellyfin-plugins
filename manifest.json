@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "guid": "6f0c3b9e-2d47-4a1e-9c58-7b3e0d1a4f62",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First version: /JellyMaxStats/Me/Plays.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-jellymax-stats/releases/download/v1.0.0.0/jellymax-stats_1.0.0.0.zip",
+        "checksum": "04e70e081f9dd34700a64069df63986f",
+        "timestamp": "2026-12-24T00:48:21Z"
+      }
+    ],
+    "name": "JellyMax Stats",
+    "description": "Each user's own watch history for the JellyMax app's statistics and achievements.",
+    "overview": "Serves the signed-in user their own plays. Reads the Playback Reporting plugin's database when it is installed (history back to its installation), and records plays itself when it is not.",
+    "owner": "zerso0408",
+    "category": "General"
+  },
+  {
+    "guid": "a7c3e9f2-5b1d-4e8a-9c6f-2d4b8e1f7a35",
+    "versions": [
+      {
+        "version": "2.2.1.0",
+        "changelog": "Sends each Expo project (Streamyfin, JellyMax) in its own request, so a person with both apps gets the notification on every device.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-push-notifications/releases/download/v2.2.1.0/push-notifications_2.2.1.0.zip",
+        "checksum": "45d327ea14052cc52c1b7868f9004035",
+        "timestamp": "2026-12-24T00:48:32Z"
+      }
+    ],
+    "name": "Push Notifications",
+    "description": "Push notifications via Streamyfin and JellyTV for new episodes of series you watch and for your Seerr requests.",
+    "overview": "New-episode and Seerr-request notifications for Streamyfin and JellyTV.",
+    "owner": "zerso0408",
+    "category": "Notifications"
+  },
+  {
+    "guid": "e3048654-6cd3-45d8-81d2-14c304f8e606",
+    "versions": [
+      {
+        "version": "1.4.3.0",
+        "changelog": "Seasonal rows no longer answer 500 through Home Screen Sections.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-home-sections-plus/releases/download/v1.4.3.0/home-sections-plus_1.4.3.0.zip",
+        "checksum": "9543604177343513e28545fd8b64836c",
+        "timestamp": "2026-12-24T00:48:31Z"
+      }
+    ],
+    "name": "Home Sections Plus",
+    "description": "Extra Home Screen Sections: Streamystats recommendations, recently added per library and calendar-driven seasonal sections.",
+    "overview": "Streamystats, recently added per library and seasonal sections for Home Screen Sections.",
+    "owner": "zerso0408",
+    "category": "General"
+  },
+  {
+    "guid": "a5d21f68-9b3c-4e07-8d54-1c6f2e9b7a30",
+    "versions": [
+      {
+        "version": "1.0.2.0",
+        "changelog": "Configuration page logic moved from an inline script to a data-controller module, which the web client actually executes.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-server-defaults/releases/download/v1.0.2.0/server-defaults_1.0.2.0.zip",
+        "checksum": "f58c189856be1ab88672a8cd3d93de95",
+        "timestamp": "2026-12-24T00:48:24Z"
+      }
+    ],
+    "name": "Server Defaults",
+    "description": "Server-wide default library order plus hiding or redirecting the built-in home screen user settings.",
+    "overview": "Writes a server-wide library order into every user's settings and can hide or redirect the built-in \"Home\" page in the user settings, which is useful when the home screen is provided by Home Screen Sections.",
+    "owner": "zerso0408",
+    "category": "General"
+  },
+  {
+    "guid": "b8298e01-2697-407a-b44d-aa8dc795e850",
+    "versions": [
+      {
+        "version": "3.0.4.11",
+        "changelog": "Fork build: section API for other plugins, users can order their sections, faster Continue Watching and Next Up.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-home-sections/releases/download/v3.0.4.11/home-screen-sections_3.0.4.11.zip",
+        "checksum": "3b6bab0e9e1fddf35ea5e94d541b71a6",
+        "timestamp": "2026-12-24T00:48:37Z"
+      }
+    ],
+    "name": "Home Screen Sections",
+    "description": "Dynamic, Netflix style home screen sections for Jellyfin. Fork by zerso0408.",
+    "overview": "Server provided home screen sections.",
+    "owner": "IAmParadox27",
+    "category": "General"
+  }
+]
