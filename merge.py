@@ -7,9 +7,10 @@ ROOT = pathlib.Path(__file__).resolve().parent
 
 
 def fetch(repo):
+    # Releases update the manifest on main, which need not be the default branch.
     # A repository that cannot be read stops the run: the published manifest then stays as it is.
     answer = subprocess.run(
-        ["gh", "api", f"repos/{repo}/contents/manifest.json", "-H", "Accept: application/vnd.github.raw"],
+        ["gh", "api", f"repos/{repo}/contents/manifest.json?ref=main", "-H", "Accept: application/vnd.github.raw"],
         check=True, capture_output=True)
     return json.loads(answer.stdout)
 

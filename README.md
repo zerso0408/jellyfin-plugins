@@ -17,6 +17,7 @@ https://raw.githubusercontent.com/zerso0408/jellyfin-plugins/main/manifest.json
 | [Home Sections Plus](https://github.com/zerso0408/jellyfin-plugin-home-sections-plus) | Zusätzliche Sections für Home Screen Sections |
 | [Server Defaults](https://github.com/zerso0408/jellyfin-plugin-server-defaults) | Serverweite Bibliotheksreihenfolge |
 | [Home Screen Sections](https://github.com/zerso0408/jellyfin-plugin-home-sections) | Fork von [IAmParadox27](https://github.com/IAmParadox27/jellyfin-plugin-home-sections) |
+| [JellyMax Core](https://github.com/zerso0408/jellyfin-plugin-jellymax-core) | Fork von [Streamyfin](https://github.com/streamyfin/jellyfin-plugin-streamyfin) für die JellyMax-App |
 
 ## Wie es funktioniert
 
