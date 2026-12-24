@@ -3,6 +3,14 @@
     "guid": "6f0c3b9e-2d47-4a1e-9c58-7b3e0d1a4f62",
     "versions": [
       {
+        "version": "1.1.0.0",
+        "changelog": "Me/Rank for the year review, Client and DeviceName on every play, admin setting for household names.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-jellymax-stats/releases/download/v1.1.0.0/jellymax-stats_1.1.0.0.zip",
+        "checksum": "bfa0b0dfa9112891e22e6b6e381f6009",
+        "timestamp": "2026-12-24T10:05:29Z"
+      },
+      {
         "version": "1.0.0.0",
         "changelog": "First version: /JellyMaxStats/Me/Plays.",
         "targetAbi": "12.0.0.0",
@@ -115,5 +123,31 @@
         "timestamp": "2026-12-24T01:26:49Z"
       }
     ]
+  },
+  {
+    "guid": "7cb4ac1f-9742-4c55-af46-c75d21df39e4",
+    "versions": [
+      {
+        "version": "1.0.1.0",
+        "changelog": "Faster: the watchlist opens at once from memory while Seerr syncs in the background; Seerr pages and title details are fetched in parallel; library lookups are cached.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-watchlist/releases/download/v1.0.1.0/watchlist_1.0.1.0.zip",
+        "checksum": "8cd3fcc7d135f4d2eacdc142dca3805e",
+        "timestamp": "2026-12-24T09:56:20Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "First version: watchlist page, watchlist buttons, search, two-way sync with Seerr, takes over the KefinTweaks watchlist.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/zerso0408/jellyfin-plugin-watchlist/releases/download/v1.0.0.0/watchlist_1.0.0.0.zip",
+        "checksum": "77b9fe6b2ab709f9c64edd914642a665",
+        "timestamp": "2026-12-24T09:47:20Z"
+      }
+    ],
+    "name": "Watchlist",
+    "description": "A watchlist in Jellyfin's web interface, kept in sync with Seerr. Add any movie or series, in your library or not.",
+    "overview": "Watchlist page, buttons on detail pages and cards, two-way sync with Seerr. Replaces the KefinTweaks watchlist and keeps its entries.",
+    "owner": "zerso0408",
+    "category": "General"
   }
 ]
