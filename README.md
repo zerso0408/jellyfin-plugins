@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/zerso0408/jellyfin-plugins/main/manifest.json
 | [Server Defaults](https://github.com/zerso0408/jellyfin-plugin-server-defaults) | Serverweite Bibliotheksreihenfolge |
 | [Home Screen Sections](https://github.com/zerso0408/jellyfin-plugin-home-sections) | Fork von [IAmParadox27](https://github.com/IAmParadox27/jellyfin-plugin-home-sections) |
 | [JellyMax Core](https://github.com/zerso0408/jellyfin-plugin-jellymax-core) | Fork von [Streamyfin](https://github.com/streamyfin/jellyfin-plugin-streamyfin) für die JellyMax-App |
+| [Watchlist](https://github.com/zerso0408/jellyfin-plugin-watchlist) | Watchlist-Seite in der Weboberfläche, abgeglichen mit Seerr (ersetzt die KefinTweaks-Watchlist) |
 
 ## Wie es funktioniert
 
